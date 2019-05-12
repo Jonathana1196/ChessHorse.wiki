@@ -4,7 +4,7 @@
 
 ### Programa de Licenciatura en Ingeniería en Computadores
 
-### Curso: CE-2103 Algoritmos y Estructura de Datos II
+### Curso: CE-3104 Lenguajes, Compiladores e intérpretes
 
 ![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
