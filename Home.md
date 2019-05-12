@@ -4,7 +4,7 @@
 
 ### Programa de Licenciatura en Ingeniería en Computadores
 
-### Curso: CE-3104 Lenguajes, Compiladores e intérpretes
+### Curso: CE-3104 Lenguajes, Compiladores e Intérpretes
 
 ![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
