@@ -9,7 +9,7 @@
 ![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
 ### Proyecto
-League of Gems
+PDC
  
 ### Realizado por:
 Kenneth Hernández Salas
