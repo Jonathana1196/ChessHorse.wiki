@@ -41,3 +41,9 @@ Si se escogió una matriz de 5x5 deberá contener 5 listas que serán las filas 
 ![Matriz](https://github.com/Jonathana1196/ChessHorse/blob/master/src/MatrizPDCTest.png)
 
 * PDC-Pintar: Abre una interfaz con una animación de los movimientos correspondientes a una de las soluciones al problema, representado en una matriz de colores donde el verde es la posición actual del caballo y el azul es el rastro de sus movimientos anteriores.
+
+![Infinity](https://github.com/Jonathana1196/ChessHorse/blob/master/src/Infinity.png)
+
+Cuando termina de pintar el recorrido se mostrará así.
+
+![Endgame](https://github.com/Jonathana1196/ChessHorse/blob/master/src/Endgame.png)
